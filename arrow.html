@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Arrow Function</title>
+</head>
+
+<body>
+
+    <h1>Arrow Function Example</h1>
+
+    <p id="output"></p>
+
+    <script>
+
+        // Normal function
+        function add(a, b) {
+            return a + b;
+        }
+
+        // Arrow function
+        const addition = (a, b) => {
+            return a + b;
+        };
+
+        // Short arrow function
+        const multiply = (a, b) => a * b;
+
+        let result = "";
+
+        result += "Normal Function: " + add(10, 20) + "<br>";
+
+        result += "Arrow Function: " + addition(10, 20) + "<br>";
+
+        result += "Multiplication: " + multiply(5, 4);
+
+        document.getElementById("output").innerHTML = result;
+
+    </script>
+
+</body>
+
+</html>
